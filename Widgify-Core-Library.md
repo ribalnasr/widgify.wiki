@@ -12,7 +12,7 @@ If you're interested in creating your own widgets, you will be creating 3 files 
 - a **WidgifyBaseComponent** class (with an html and possibly some css)
 - a **WidgifySettings** interface
 
-To learn more about creating your own widgets with the [@widgify/cli](https://github.com/ribalnasr/widgify/wiki/widgify-cli), visit https://github.com/ribalnasr/widgify/wiki/widgify-cli.
+[Learn more](https://github.com/ribalnasr/widgify/wiki/Base-Class,-Component-and-Interface) about these base files.
 
 ## Installation
 ```sh
