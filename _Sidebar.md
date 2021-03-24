@@ -1,4 +1,4 @@
-> Welcome
-> @widgify/core
-> > base
-> > widgify Component
+* [Welcome](https://github.com/ribalnasr/widgify/wiki)
+* [@widgify/core](https://github.com/ribalnasr/widgify/wiki/@widgify-core)
+    * Base Class, Component and Interface
+    * The \<widgify> Component
