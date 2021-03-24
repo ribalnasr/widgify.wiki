@@ -73,9 +73,12 @@ It consists mainly on 2 elements:
 _more at https://github.com/ribalnasr/widgify/tree/master/projects/widgify/core_
 
 ----
+
 [__@widgify/common__](https://github.com/ribalnasr/widgify/tree/master/projects/widgify/common) are the main widgets you'll definetly use in every Widgify project.
 _more at https://github.com/ribalnasr/widgify/tree/master/projects/widgify/common_
+
 ----
+
 [__@widgify/cli__](https://github.com/ribalnasr/widgify/tree/master/projects/widgify/cli) If you're interested in making the Widgify libraries richer and create your own widgets, use the cli to easily create the base template for every new widget.
 _more at https://github.com/ribalnasr/widgify/tree/master/projects/widgify/cli_
 
