@@ -3,6 +3,8 @@ Unless you're creating your own widget from scratch, the **\<widgify>** componen
 The \<widgify> component takes 1 input called **\[widget]** and this is where you will load all the logic in your component's TS file.
 
 ```html
+<!-- page.component.html -->
+
 <widgify [widget]="customWidget"></widgify>
 ```
 
@@ -14,8 +16,10 @@ The _customWidget_ property assigned to the component's **[widget]** input is cr
 ### Examples
 
 A simple text message with a class name to enable styling:
-_component.ts_
+
 ```ts
+  // page.component.ts
+
   import { WidgifyText } from '@widgify/common';
   // ...
   public customWidget = new WidgifyText({
@@ -26,6 +30,8 @@ _component.ts_
 
 A form with an input and button using the @widgify/ionic library:
 ```ts
+  // page.component.ts
+
   import { WidgifyForm, WidgifyGroup } from '@widgify/common';
   import { WidgifyIonItem, WidgifyIonLabel, WidgifyIonInput, WidgifyIonButton } from '@widgify/ionic';
   // ...
