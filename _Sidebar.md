@@ -18,6 +18,7 @@
   * [Text](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
 
 * [@widgify/cli](https://github.com/ribalnasr/widgify/wiki/Widgify-CLI)
+  * [Create your first widget](https://github.com/ribalnasr/widgify/wiki/Widgify-CLI)
 
 * [@widgify/ionic](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
   * [Input](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
