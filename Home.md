@@ -3,6 +3,8 @@
 
 Widgify is an Angular library that makes it easy to create and/or reuse widgets from components with a settings property and reuse them within your Angular code without having to write more than one html line.
 
+## NOTE: This library is still in its early development phase.
+
 Widgify is perfect to create content managment systems and dashboards for your application. It can be used as a complete UI or just a part of it.
 
 ## Looking for Collaborators
