@@ -21,6 +21,10 @@ export interface YourCustomWidgetSettings extends WidgifySettings {
 ```ts
 // your-custom-widget.component.ts
 
+@Component({
+  selector: 'your-custom-widget',
+  templateUrl: './your-custom-widget.component.html'
+})
 export class YourCustomWidgetComponent extends WidgifyBaseComponent<YourCustomWidgetSettings> {
 
   /**
