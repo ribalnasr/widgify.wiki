@@ -4,7 +4,9 @@ If you're interested in creating your own widgets, you will be following these 3
 
    This is how your widget's settings will look like.
 ```ts
-export interface YourCustomWidgifySettings extends WidgifySettings {
+// your-custom-widget.interface.ts
+
+export interface YourCustomWidgetSettings extends WidgifySettings {
 
   /**
    * Create here the properties you need for your widget's logic.
@@ -17,8 +19,9 @@ export interface YourCustomWidgifySettings extends WidgifySettings {
 
 2. Create a component extended from the **WidgifyBaseComponent** class (with an html and possibly some css)
 ```ts
-// your-custom-widgify.component.ts
-export class YourCustomWidgifyComponent extends WidgifyBaseComponent<YourCustomWidgifySettings> {
+// your-custom-widget.component.ts
+
+export class YourCustomWidgetComponent extends WidgifyBaseComponent<YourCustomWidgetSettings> {
 
   /**
    * This is where you write your custom widget's logic.
@@ -35,7 +38,7 @@ export class YourCustomWidgifyComponent extends WidgifyBaseComponent<YourCustomW
 
 ```
 ```html
-<!-- your-custom-widgify.component.html -->
+<!-- your-custom-widget.component.html -->
 
 <h1>{{ title | async }}</h1>
 
@@ -52,14 +55,16 @@ export class YourCustomWidgifyComponent extends WidgifyBaseComponent<YourCustomW
 By extending from this base class you need to supply the settings interface you created in step 1, and the component that you created in step 2.
 
 ```ts
-export class YourCustomWidgifyWidget extends WidgifyBase<YourCustomWidgifySettings> {
+// your-custom-widget.class.ts
 
-  public component = YourCustomWidgifyComponent;
+export class YourCustomWidget extends WidgifyBase<YourCustomWidgetSettings> {
+
+  public component = YourCustomWidgetComponent;
 
   /**
    * If your widget needs some default settings, enter them here.
    */
-  public defaults: WidgifyFormSettings = {};
+  public defaults: YourCustomWidgetSettings = {};
 
 }
 ```
