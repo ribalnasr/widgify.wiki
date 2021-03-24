@@ -1,4 +1,21 @@
 * [Welcome](https://github.com/ribalnasr/widgify/wiki)
+
 * [@widgify/core](https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library)
-    * [Base Class, Component and Interface](https://github.com/ribalnasr/widgify/wiki/Base-Class,-Component-and-Interface)
-    * [The \<widgify> Component](https://github.com/ribalnasr/widgify/wiki/The-widgify-Component)
+  * [Base Class, Component and Interface](https://github.com/ribalnasr/widgify/wiki/Base-Class,-Component-and-Interface)
+  * [The \<widgify> Component](https://github.com/ribalnasr/widgify/wiki/The-widgify-Component)
+
+* [@widgify/common](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [Dynamic](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [Form](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [Group](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [MouseEvent](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [Repeater](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+  * [Text](https://github.com/ribalnasr/widgify/wiki/Widgify-Common)
+
+* [@widgify/cli](https://github.com/ribalnasr/widgify/wiki/Widgify-CLI)
+
+* [@widgify/ionic](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
+  * [Input](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
+  * [Item](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
+  * [Label](https://github.com/ribalnasr/widgify/wiki/Widgify-Ionic-Library)
+  * new widgets for all Ionic components soon.
