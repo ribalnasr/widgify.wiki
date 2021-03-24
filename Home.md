@@ -96,7 +96,7 @@ Instructions on how to use them in your own application are linked below.
 We would love to add more and more plugins, like AngularMaterial widgets or maybe some Graphs & Charts, and once again, you're welcome to create your own and share them with us to be listed here :)
 
 ## Donate
-If you like this project and want me to make it my full-time job, please donate:
+If you like this project and want to help me to make it my full-time job, please donate:
 
 ## License
 
