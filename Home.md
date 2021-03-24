@@ -70,7 +70,7 @@ It consists mainly on 2 elements:
 - The base for every other widget created or to be created.
 - The <widgify> component that takes a [widget] input.
 
-_more at https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library
+_more at https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library_
 
 ----
 
