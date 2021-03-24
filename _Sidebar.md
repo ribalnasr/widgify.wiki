@@ -1,4 +1,9 @@
 * [Introduction](https://github.com/ribalnasr/widgify/wiki)
+  * [Usage](https://github.com/ribalnasr/widgify/wiki#Usage)
+  * [Installation](https://github.com/ribalnasr/widgify/wiki#Installation)
+  * [Documentation](https://github.com/ribalnasr/widgify/wiki#Documentation)
+  * [Plugins](https://github.com/ribalnasr/widgify/wiki#Plugins)
+
 
 * [@widgify/core](https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library)
   * [The \<widgify> Component](https://github.com/ribalnasr/widgify/wiki/The-widgify-Component)
