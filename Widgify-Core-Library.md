@@ -18,3 +18,5 @@ If you're interested in creating your own widgets, you will be creating 3 files 
 ```sh
 nom i -s @widgify/core
 ```
+
+### Next: [__The \<widgify> component →__](https://github.com/ribalnasr/widgify/wiki/The-widgify-Component)
