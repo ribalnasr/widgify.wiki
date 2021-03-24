@@ -65,12 +65,12 @@ npm i -s @widgify/core @widgify/common
 
 ## Documentation
 
-[__@widgify/core__](https://github.com/ribalnasr/widgify/wiki/@widgify-core) is the core library that make everything possible.
+[__@widgify/core__](https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library) is the core library that make everything possible.
 It consists mainly on 2 elements:
 - The base for every other widget created or to be created.
 - The <widgify> component that takes a [widget] input.
 
-_more at https://github.com/ribalnasr/widgify/wiki/@widgify-core
+_more at https://github.com/ribalnasr/widgify/wiki/Widgify-Core-Library
 
 ----
 
