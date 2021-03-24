@@ -55,3 +55,4 @@ A form with an input and button using the @widgify/ionic library:
   })
 ```
 
+### Next: [__Base Class, Component and Interface →__](https://github.com/ribalnasr/widgify/wiki/Base-Class,-Component-and-Interface)
