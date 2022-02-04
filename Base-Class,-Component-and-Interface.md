@@ -35,7 +35,7 @@ export class YourCustomWidgetComponent extends WidgifyBaseComponent<YourCustomWi
    */
 
   public title = this.settings$.pipe(
-    map(settings => `My dogs names are ${settings.names.join(', ')}.`)
+    map(settings => `My dogs names are ${settings.current.names.join(', ')}.`)
   )
 
 }
