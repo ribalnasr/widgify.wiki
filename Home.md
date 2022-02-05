@@ -53,8 +53,6 @@ _component.ts_
       }),
   })
 
-  public widget = this.dynamicWidget;
-
 ```
 
 
