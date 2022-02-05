@@ -33,7 +33,7 @@ _component.ts_
 
 _component.ts_
 ```ts
-  private clickCount = new ReplaySubject<number>();
+  private clickCount = new BehaviorSubject<number>(0);
   public helloWidgify = new WidgifyDynamic({
     class: 'dynamic',
     data: this.clickCount,
@@ -55,9 +55,6 @@ _component.ts_
 
   public widget = this.dynamicWidget;
 
-  ngOnInit() {
-    this.clickCount.next(0);
-  }
 ```
 
 
